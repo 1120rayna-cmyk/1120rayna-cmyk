@@ -1,16 +1,37 @@
-## Hi there 👋
+# :3 halo
 
-<!--
-**1120rayna-cmyk/1120rayna-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### cse student \ research work \ wannabe developer
 
-Here are some ideas to get you started:
+im a undergrad student at vit vellore, trying to make smth worthwhile and learn new things. im mostly interested in ai and scientific research, and its intersection w technology.
+i really like building fun stuff, experimenting w computational methods, analysis, and if im not abandoning these projects half way they are probably be visible on here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### so far my interests are
+
+-computational planetary science
+-machine learning & explainable AI
+- scientific computing n data analysis
+- software development
+- research-driven problem solving
+
+### my visible works!
+
+**Asteroid Bennu — Spectral Characterization**
+
+Research involving OSIRIS-REx OVIRS spectral data and non-negative mineral endmember estimation.
+
+**Explainable AI — Explanation Stability**
+
+Exploring SHAP and LIME explanation stability under different missing-data patterns.
+
+**Lunar Rover Traversability**
+
+Computational terrain analysis using lunar digital elevation models to investigate rover traversability.
+
+### technologies used so far
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+yaaaaaay
