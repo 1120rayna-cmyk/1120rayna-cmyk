@@ -1,4 +1,4 @@
-# :3 halo
+# halo
 
 ### cse student \ research work \ wannabe developer
 
