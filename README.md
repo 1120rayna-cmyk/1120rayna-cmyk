@@ -7,8 +7,8 @@ i really like building fun stuff, experimenting w computational methods, analysi
 
 ### so far my interests are
 
--computational planetary science
--machine learning & explainable AI
+- computational planetary science
+- machine learning & explainable AI
 - scientific computing n data analysis
 - software development
 - research-driven problem solving
